@@ -1,73 +1,181 @@
-```text
-  ____  _   _ ____    _     ___    _  ___  _   _ __  __    _    ____  
- / ___|| | | |  _ \  / \   |_  |  | |/ / || | | |  \/  |  / \  |  _ \ 
- \___ \| | | | |_) |/ _ \   | |   | ' /  || | | | |\/| | / _ \ | |_) |
-  ___) | |_| |  _ </___ \/\_| |   | . \  || | | | |  | |/ ___ \|  _ < 
- |____/ \___/|_| \_/_/   \_\__/   |_|\_|| \\__/ / |  |_/_/   \_\_| \_\
+# Hi 👋, I'm Suraj Kumar
 
- root@suraj-kumar:~$ neofetch --user "Suraj Kumar"
- ───────────────────────────────────────────────────────────────────────
-            /  \           USER: ....... Suraj Kumar
-           / /\ \          HOST: ....... IIIT Pune (ECE '28)
-          / /  \ \         CGPA: ....... 9.07 / 10.0
-         / / /\ \ \        OS: ......... Ubuntu 24.04 LTS (x86_64)
-        / / /  \ \ \       KERNEL: ..... Full-Stack & DSA Specialist
-       / / / /\ \ \ \      UPTIME: ..... 900+  DSA Problems Solved
-      / /_/__\ \ \ \ \    
-     /________\ \ \ \ \
-    /__________\ \_\ \_\   STATUS: ..... Open to SDE Roles
-```
-### 📌 Featured Projects
+<img align="right" width="28%" src="Assets/Programming.gif">
 
-#### 🎓 [Campus-Sphere](https://campus-sphere-liard.vercel.app/)
-Monorepo ecosystem for real-time campus events & management
-`React` `Node.js` `MongoDB` `WebSocket`
+<a href="https://github.com/Surajshivam-123"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&pause=1000&color=2196F3&center=false&vCenter=true&width=520&lines=Full+Stack+Developer;DSA+Specialist;AI+ML+Enthusiast;Open+to+SDE+Roles" alt="Typing SVG" /></a>
 
-#### 🚆 [OptimRoute](https://optim-route.vercel.app/)
-Finds multiple train routes — direct or indirect — efficiently
-`TypeScript`  `AuraDB`
- 
-### 🚀 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<br/><br/>
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<a href="https://www.linkedin.com/in/suraj-kumar-79522b324"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:skumar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;
+<a href="https://discord.com/users/suiii070707"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+<br/>
 
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/AuraDB-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+<a href="https://leetcode.com/u/Surajshivam-123"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>&nbsp;
+<a href="https://codeforces.com/profile/s_u_r_a_j"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>&nbsp;
+<a href="https://codechef.com/users/skumar919810"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>&nbsp;
+<a href="https://surajshivam-123.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio"></a>
 
-### 🛠️ Developer Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<br clear="both">
 
-### 🤖 AI/ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+<hr>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://campus-sphere-liard.vercel.app/">🎓 Campus-Sphere</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Monorepo-181717?style=flat-square&logo=github&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Real--Time-25D366?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square"/>
+      </p>
+      <p>Monorepo ecosystem for real-time campus events and management, with live updates delivered over WebSockets.</p>
+      <p align="center">
+        <code>React</code> &nbsp;<code>Node.js</code> &nbsp;<code>MongoDB</code> &nbsp;<code>WebSocket</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://optim-route.vercel.app/">🚆 OptimRoute</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Graph%20Database-008CC1?style=flat-square&logo=neo4j&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square"/>
+      </p>
+      <p>Finds multiple train routes, direct or indirect, efficiently by modelling the rail network as a graph.</p>
+      <p align="center">
+        <code>TypeScript</code> &nbsp;<code>AuraDB</code> &nbsp;<code>Neo4j</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<details open>
+<summary><b>💻 Languages</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,py,c,js,ts" />
+  </a>
+</div>
+</details>
+
+<details open>
+<summary><b>🌐 Frontend</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+  </a>
+</div>
+</details>
+
+<details open>
+<summary><b>⚙️ Backend & APIs</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,grafana" />
+  </a>
+</div>
+</details>
+
+<details open>
+<summary><b>🗄️ Databases</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mongodb,redis,mysql,neo4j" />
+  </a>
+</div>
+</details>
+
+<details open>
+<summary><b>🛠️ Developer Tools</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,postman,ubuntu,vscode" />
+  </a>
+</div>
+</details>
+
+<details open>
+<summary><b>🤖 AI / ML</b></summary>
+<br/>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=tensorflow,opencv,pandas,numpy" />
+  </a>
+</div>
+</details>
+
+<hr>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div width="100%" align="center">
+  <a href="https://github.com/Surajshivam-123">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ranit.vercel.app/api?username=Surajshivam-123&theme=radical&hide_border=true&card_width=495&include_all_commits=true&count_private=true&show_icons=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-ranit.vercel.app/api?username=Surajshivam-123&include_all_commits=true&count_private=true&show_icons=true&card_width=495" />
+      <img width="400px" align="center" src="https://github-readme-stats-ranit.vercel.app/api?username=Surajshivam-123&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&card_width=495" alt="GitHub Stats" />
+    </picture>
+  </a>
+  <a href="https://github.com/Surajshivam-123">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-ranit.vercel.app?user=Surajshivam-123&theme=radical&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-ranit.vercel.app?user=Surajshivam-123" />
+      <img width="400px" align="center" src="https://github-readme-streak-stats-ranit.vercel.app?user=Surajshivam-123&theme=radical&hide_border=true" alt="Streak Stats" />
+    </picture>
+  </a>
+</div>
+
+<h2 align="center">🔥 Top Languages</h2>
+
+<div width="100%" align="center">
+  <a href="https://github.com/Surajshivam-123">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ranit.vercel.app/api/top-langs/?username=Surajshivam-123&layout=compact&theme=radical&hide_border=true&langs_count=10&size_weight=0.5&count_weight=0.5" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-ranit.vercel.app/api/top-langs/?username=Surajshivam-123&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5" />
+      <img align="center" src="https://github-readme-stats-ranit.vercel.app/api/top-langs/?username=Surajshivam-123&layout=compact&theme=radical&hide_border=true&langs_count=10&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
+    </picture>
+  </a>
+</div>
+
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<div width="100%" align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ranit.vercel.app/?username=Surajshivam-123&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ranit.vercel.app/?username=Surajshivam-123&no-bg=false&margin-w=4&row=1" />
+      <img width="804px" alt="GitHub Trophies" src="https://github-profile-trophy-ranit.vercel.app/?username=Surajshivam-123&no-frame=true&hide_border=true&no-bg=false&margin-w=4&row=1" />
+    </picture>
+  </a>
+</div>
+
+<hr>
+
+<div align="center">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img height="20" src="https://komarev.com/ghpvc/?username=Surajshivam-123&color=blue" alt=""/></a>
+  <a href="https://github.com/Platane/snk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surajshivam-123/Surajshivam-123/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Surajshivam-123/Surajshivam-123/output/github-snake.svg" />
+      <img width="804px" alt="github-snake" src="https://raw.githubusercontent.com/Surajshivam-123/Surajshivam-123/output/github-snake-dark.svg" />
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <i>Always learning, always building. Let's connect! 🚀</i>
+</div>
